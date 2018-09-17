@@ -1,0 +1,1 @@
+Copy right reserved by Schneider Electric (China) Co., Ltd.
